@@ -1,0 +1,5 @@
+{
+  "name": "SecurUX Analyst",
+  "description": "A comprehensive cybersecurity and UI/UX audit tool powered by Gemini 3 Flash. Analyzes website content for security vulnerabilities, phishing patterns, and usability risks.",
+  "requestFramePermissions": []
+}
